@@ -7,8 +7,8 @@
   - [Rennet](rennet)
   - [Completionist Banner](Completionist-Banner)
 ### Mobs
-  - [Wooly cows](wooly_cows)
+  - [Wooly cows](wooly-cows)
 ### Effects
-  - [Cozy Home](cozy_home)
+  - [Cozy Home](cozy-home)
 ### Troubleshooting
   - [Misc](faq)
