@@ -1,5 +1,5 @@
 ### Blocks
-  - [Cheese press](press)
+  - [Cheese press](Cheese-press)
   - [Cauldron](cauldron)
   - [Woodcutter](woodcutter)
 ### Items
