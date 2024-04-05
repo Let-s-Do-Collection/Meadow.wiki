@@ -42,7 +42,7 @@ Once you've placed the ingredients needed for the respective recipe into the cor
 ***
 
 ### Woodcutter
-<img src="https://imgur.com/Y2kg51j.png" alt="cheese_press" align="left" width="50" height="50" style="margin-right:20px;">
+<img src="https://imgur.com/Y2kg51j.png" alt="woodcutter" align="left" width="50" height="50" style="margin-right:20px;">
 
 Protect the forests! Save wood
 
@@ -55,4 +55,16 @@ The woodcutter behaves similarly to the vanilla stonecutter, but instead of ston
 <div align="center">
 <img src="https://github.com/satisfyu/Meadow/assets/65647523/dfcb5ec4-a0f7-43d3-9351-8f3d298ee586" alt="woodcutter_gui" width="300"/>
 </div>
+
+### Wooden Cauldron
+<img src="https://imgur.com/54Pc31i.png" alt="cauldron" align="left" width="50" height="50" style="margin-right:20px;">
+
+Similar to a usual Cauldron you can store Powder Snow and Water inside of it - it's the perfect early game alternative to save Iron. 
+
+... Lava? No. You can't place Lava inside of it. It's a **Wooden** Cauldron.
+
+<br>
+
+***
+
 
