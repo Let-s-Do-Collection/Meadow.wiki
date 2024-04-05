@@ -18,7 +18,11 @@ Here you can find some answers to the most frequently asked questions and a plai
 |---------------|----------------------------------------------------------------|
 | **YOU**       | For downloading and playing Meadow.                            |
 | MissLilitu    | For constant support, guideline and art decisions              |
+| BaumeisterJo  | For Development and Contributing                               |
+| Cristelknight | For Development and Contributing                               |
 | Ninidaj       | For supporting me and the whole Let's Do Series                |
 | Tefnya        | For contributing RU translation                                |
-| unRoman       | For not doing the UK translation yet ❤️                        |
+| Cabaneter        | For contributing ES translation                                |
+| roby1164        | For contributing IT translation                                |
+| unRoman       | For contributing the UK translation                        |
 | sillymoon     | For contributing CN translation                                |
