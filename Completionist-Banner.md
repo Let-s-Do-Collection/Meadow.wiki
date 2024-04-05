@@ -7,7 +7,7 @@ The Completionist Banner is awarded to all players who have crafted every cheese
 <br>
 <br>
 
-Thank you for playing Bakery! <3
+Thank you for playing Meadow! <3
 
 <br>
 <br>
