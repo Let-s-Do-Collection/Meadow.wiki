@@ -1,4 +1,4 @@
-Cheese wheels are made using the [Cheese press](press).
+Cheese wheels are made using the [Cheese press](Cheese-press).
 
 There are 7 types of cheeses in Meadow:
 * Normal cheese
