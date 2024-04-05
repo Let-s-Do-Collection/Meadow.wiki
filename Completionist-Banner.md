@@ -1,4 +1,4 @@
-The Completionist Banner is awarded to all players who have crafted every Baked Good from the Bakery Mod.
+The Completionist Banner is awarded to all players who have crafted every cheese variant from the mod.
 
 <br>
 
