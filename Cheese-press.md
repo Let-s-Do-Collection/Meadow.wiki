@@ -6,9 +6,9 @@ The Cheese Press is your primary crafting station for making cheese.
 
 The block has two input slots: one for [rennet](rennet) and one for milk.
 
-Once you've placed the ingredients needed for the respective recipe into the corresponding input slots, it takes around a minute for the pressing process to complete - the crafted [cheese wheel](cheese) then appears in the output slot.
+Once you've placed the ingredients needed for the respective recipe into the corresponding input slots, it takes around a minute for the pressing process to complete - the crafted [cheese wheel](Cheese-(wheels)) then appears in the output slot.
 
-Depending on which type of milk you use, the produced [cheese](cheese) is different. There are 7 types of cheese.
+Depending on which type of milk you use, the produced [cheese](Cheese-(wheels)) is different. There are 7 types of cheese.
 
 Note: The cheese wheel located in the output slot is also displayed within the block in the game world.
 
