@@ -1,10 +1,10 @@
 ### Blocks
   - [Cheese press](press)
-  - [Fondue](fondue)
   - [Cauldron](cauldron)
   - [Woodcutter](woodcutter)
 ### Items
-  - [Cheese](cheese)
+  - [Cheese (wheel)](cheese)
+  - [Rennet](rennet)
   - [Completionist Banner](Completionist-Banner)
 ### Mobs
   - [Wooly cows](wooly_cows)
