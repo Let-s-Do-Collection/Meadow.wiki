@@ -3,7 +3,7 @@
   - [Cauldron](cauldron)
   - [Woodcutter](woodcutter)
 ### Items
-  - [Cheese (wheel)](cheese-(wheel))
+  - [Cheese (wheel)](cheese-(wheels))
   - [Rennet](rennet)
   - [Completionist Banner](Completionist-Banner)
 ### Mobs
