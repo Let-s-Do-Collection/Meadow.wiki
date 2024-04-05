@@ -1,7 +1,7 @@
 ### Blocks
-  - [Cheese press](Cheese-press)
-  - [Cauldron](cauldron)
-  - [Woodcutter](woodcutter)
+  - [Cheese Press](blocks#cheese-press)
+  - [Cooking Cauldron](blocks#cooking-cauldron)
+  - [Woodcutter](blocks#woodcutter)
 ### Items
   - [Cheese (wheel)](cheese-(wheels))
   - [Rennet](rennet)
