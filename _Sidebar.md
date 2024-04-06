@@ -22,5 +22,3 @@
   - [Bears](mobs#bears)
 ### Effects
   - [Cozy Home](cozy-home)
-### Troubleshooting
-  - [Misc](faq)
