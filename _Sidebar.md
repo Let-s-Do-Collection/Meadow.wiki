@@ -10,11 +10,12 @@
   - [Fondue](blocks#fondue)
   - [Climbing Rope](blocks#climbing-rope)
   - [Decorative Blocks](blocks#decorative-blocks)
-
 ### Items
-  - [Cheese (wheel)](cheese-(wheels))
-  - [Rennet](rennet)
-  - [Completionist Banner](Completionist-Banner)
+  - [Alpine Salt](items#alpine-salt)
+  - [Rennet](items#rennet)
+  - [Watering Can](items#watering-can)
+  - [Armor](items#armor)
+  - [Completionist Banner](items#completionist-banner)
 ### Mobs
   - [Wooly Cows](wooly-cows)
 ### Effects
