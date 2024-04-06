@@ -9,6 +9,7 @@
   - [Wooden Cauldron](blocks#wooden-cauldron)
   - [Fondue](blocks#fondue)
   - [Climbing Rope](blocks#climbing-rope)
+  - [Cheese Wheel](blocks#cheese-wheel)
   - [Decorative Blocks](blocks#decorative-blocks)
 ### Items
   - [Alpine Salt](items#alpine-salt)
