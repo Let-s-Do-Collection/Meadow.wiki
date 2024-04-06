@@ -7,6 +7,8 @@
   - [Cooking Cauldron](blocks#cooking-cauldron)
   - [Woodcutter](blocks#woodcutter)
   - [Wooden Cauldron](blocks#wooden-cauldron)
+  - [Decorative Blocks](blocks#decorative-blocks)
+
 ### Items
   - [Cheese (wheel)](cheese-(wheels))
   - [Rennet](rennet)
