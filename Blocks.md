@@ -67,12 +67,40 @@ Similar to a usual Cauldron you can store Powder Snow and Water inside of it - i
 
 ***
 
+### Climbing Rope
+<img src="https://imgur.com/P1RS9O9.png" alt="rope" align="left" width="50" height="50" style="margin-right:20px;">
+
+A small but efficient tool to overcome height differences of up to 10 blocks. 
+
+<br>
+
+**Usage**
+
+Attach it to the bottom side of a block. Then, you can climb down or up the rope.
+
+***
+
+### Fondue
+<img src="https://imgur.com/U0P3e0K.png" alt="fondue" align="left" width="50" height="50" style="margin-right:20px;">
+
+Ah - Fondue. Currently, a quite famous dish from Switzerland. It's primarly there for crafting Cheese Sticks out of Cheese and Bread.
+
+<br>
+
+**Usage**
+
+The Fondue works similarly to the already known crafting stations in Minecraft: It has 2 input slot: one for bread, one for cheese (middle left) and one output slot (middle right).
+
+Once you've placed the bread and cheese in the input slot, it takes a few seconds for the crafting process to complete - the crafted item then appears in the output slot.
+
+***
+
 ### Decorative Blocks
-<img src="https://imgur.com/P0BAfdw.png" alt="cauldron" align="left" width="50" height="50" style="margin-right:20px;">
+<img src="https://imgur.com/P0BAfdw.png" alt="camera" align="left" width="50" height="50" style="margin-right:20px;">
 
 Of course, there are also some decorative blocks. Some of them, such as the camera, door mat, or fire logs, have no further use other than as a decorative element.
 
-Flower pots as well as flower boxes, on the other hand, can be equipped and decorated with small flowers. Big flower pots and wheelbarrows can be equipped with tall flowers. The Can serves as storage for milk and water.
+Flower pots as well as flower boxes, on the other hand, can be equipped and decorated with small flowers. Big flower pots and wheelbarrows can be equipped with tall flowers. The Can serves as storage for milk and water and the Oil Lantern has the same effect as a usual Lantern.
 
 <br>
 
@@ -83,7 +111,11 @@ Flower pots as well as flower boxes, on the other hand, can be equipped and deco
   <img src="https://imgur.com/NR7RJFo.png" alt="logs" width="50" height="50" style="margin-right:20px;">
   <img src="https://imgur.com/yBHG2R4.png" alt="small_flower_pot" width="50" height="50" style="margin-right:20px;">
   <img src="https://imgur.com/ukVEoZc.png" alt="wheelbarrow" width="50" height="50" style="margin-right:20px;">
+</p>
 
+<p align="center">
+  <img src="https://imgur.com/EBVmDra.png" alt="can" width="50" height="50" style="margin-right:20px;">
+  <img src="https://imgur.com/UeCnleV.png" alt="lantern" width="50" height="50" style="margin-right:20px;">
 </p>
 
 <br>
