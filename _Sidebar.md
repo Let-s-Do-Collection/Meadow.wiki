@@ -18,7 +18,8 @@
   - [Armor](items#armor)
   - [Completionist Banner](items#completionist-banner)
 ### Mobs
-  - [Wooly Cows](wooly-cows)
+  - [Wooly Cows](mobs#wooly-cows)
+  - [Bears](mobs#bears)
 ### Effects
   - [Cozy Home](cozy-home)
 ### Troubleshooting
