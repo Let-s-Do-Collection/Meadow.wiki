@@ -7,6 +7,8 @@
   - [Cooking Cauldron](blocks#cooking-cauldron)
   - [Woodcutter](blocks#woodcutter)
   - [Wooden Cauldron](blocks#wooden-cauldron)
+  - [Fondue](blocks#fondue)
+  - [Climbing Rope](blocks#climbing-rope)
   - [Decorative Blocks](blocks#decorative-blocks)
 
 ### Items
