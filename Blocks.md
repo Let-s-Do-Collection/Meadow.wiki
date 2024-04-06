@@ -67,4 +67,27 @@ Similar to a usual Cauldron you can store Powder Snow and Water inside of it - i
 
 ***
 
+### Decorative Blocks
+<img src="https://imgur.com/P0BAfdw.png" alt="cauldron" align="left" width="50" height="50" style="margin-right:20px;">
+
+Of course, there are also some decorative blocks. Some of them, such as the camera, door mat, or fire logs, have no further use other than as a decorative element.
+
+Flower pots as well as flower boxes, on the other hand, can be equipped and decorated with small flowers. Big flower pots and wheelbarrows can be equipped with tall flowers. The Can serves as storage for milk and water.
+
+<br>
+
+<p align="center">
+  <img src="https://imgur.com/nhrULcS.png" alt="flower_box" width="50" height="50" style="margin-right:20px;">
+  <img src="https://imgur.com/OqXlzfu.png" alt="doormat" width="50" height="50" style="margin-right:20px;">
+  <img src="https://imgur.com/e6Mi3uP.png" alt="big_flower_pot" width="50" height="50" style="margin-right:20px;">
+  <img src="https://imgur.com/NR7RJFo.png" alt="logs" width="50" height="50" style="margin-right:20px;">
+  <img src="https://imgur.com/yBHG2R4.png" alt="small_flower_pot" width="50" height="50" style="margin-right:20px;">
+  <img src="https://imgur.com/ukVEoZc.png" alt="wheelbarrow" width="50" height="50" style="margin-right:20px;">
+
+</p>
+
+<br>
+
+***
+
 
