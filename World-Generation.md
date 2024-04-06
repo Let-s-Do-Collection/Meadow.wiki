@@ -27,6 +27,7 @@ It also changes the rock: instead of stone, you will find mainly limestone in me
   <img src="https://imgur.com/1k9FVX4.png" alt="display" width="500"/>
 </div>
 
+***
 
 ### Vegetation
 <img src="https://imgur.com/zmGN5T2.png" alt="vegetation" align="left" width="50" height="50" style="margin-right:20px;">
@@ -45,3 +46,6 @@ Also, not only fallen trees can be found but also revised firs: The Pine. Pine w
   <img src="https://imgur.com/yzrzT8d.png" alt="flower" width="50" height="50" style="margin-right:20px;">
   <img src="https://imgur.com/kkS19vI.png" alt="flower" width="50" height="50" style="margin-right:20px;">
 </p>
+
+
+***
