@@ -95,6 +95,37 @@ Once you've placed the bread and cheese in the input slot, it takes a few second
 
 ***
 
+### Cheese Wheel
+<img src="https://imgur.com/UiuluUq.png" alt="cauldron" align="left" width="50" height="50" style="margin-right:20px;">
+
+Cheese Wheels are made by using a the Cheese Press.
+
+<br>
+<br>
+
+There are 7 types of cheeses in Meadow:
+* Normal cheese
+* Sheep cheese
+* Grain cheese
+* Amethyst cheese
+* Buffalo cheese
+* Goat cheese
+* Warped cheese
+
+In wheel form, they can be placed as blocks or in cheese racks.
+When in block form, wheels can be right-clicked to obtain cheese in piece form.
+
+<br>
+<br>
+
+<div align="center">
+<img src="https://github.com/satisfyu/Meadow/assets/65647523/c2a366c6-fa0e-4f33-9827-25744744ba82" alt="cheese_rack" width="400"/>
+</div>
+
+<br>
+
+***
+
 ### Decorative Blocks
 <img src="https://imgur.com/P0BAfdw.png" alt="camera" align="left" width="50" height="50" style="margin-right:20px;">
 
