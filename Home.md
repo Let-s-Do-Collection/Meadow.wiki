@@ -21,6 +21,7 @@ Here you can find some answers to the most frequently asked questions and a plai
 | BaumeisterJo  | For Development and Contributing                               |
 | Cristelknight | For Development and Contributing                               |
 | Ninidaj       | For supporting me and the whole Let's Do Series                |
+| Mutt          | For providing Screenshots used in this Wiki              |
 | Tefnya        | For contributing RU translation                                |
 | Cabaneter        | For contributing ES translation                                |
 | roby1164        | For contributing IT translation                                |
