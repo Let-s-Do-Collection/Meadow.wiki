@@ -17,9 +17,9 @@ Warped wooly cows, with their distinct appearance, emerge near lit nether portal
 Bears have a chance to spawn in all types of forests.
 
 <br>
-<br>
 
 Generally, they are peaceful animals. However, if they have babies with them and you approach them, there is a chance they will attack you.
 
+**Note:** Those are Bears. You can't tame them!
 
 ***
